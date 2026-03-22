@@ -1,3 +1,3 @@
-module github.com/Yandex-Practicum/sprint9-final
+module Yandex/Final-9/Final-9
 
 go 1.24.1
